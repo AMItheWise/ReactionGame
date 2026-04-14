@@ -1,0 +1,24 @@
+{
+  "name": "gridlight-reaction",
+  "description": "Mobile-first F1-inspired reaction-time game built with Vite and vanilla TypeScript.",
+  "license": "MIT",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "npm run test:e2e",
+    "test:e2e": "playwright test"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.7.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.4"
+  }
+}
