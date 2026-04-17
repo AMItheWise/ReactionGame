@@ -1,0 +1,12 @@
+{
+  "name": "gridlight-reaction-portfolio-slides",
+  "private": true,
+  "version": "0.1.0",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node src/build_portfolio_deck.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
